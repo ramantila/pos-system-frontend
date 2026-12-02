@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.next/
+out/
+
+# Env
+.env*.local
+
+# Mac
+.DS_Store
+._*
+node_modules/
+Archive.zip
+*.zip
+Archive.zip
